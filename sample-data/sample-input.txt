@@ -1,0 +1,7 @@
+name:John Doe
+age:30
+city:New York
+email:john@example.com
+phone:+1-555-123-4567
+department:Engineering
+role:Senior Developer
